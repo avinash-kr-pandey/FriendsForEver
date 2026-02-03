@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendship Proposal </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-bg"></div>
+        <div class="floating-shapes" id="shapes-container"></div>
+    </div>
+
+    <!-- Page 1 - Initial Proposal -->
+    <div class="page page1 active" id="page1">
+        <h1>Hello, Shiya! How are you doing?</h1>
+        <h1>
+            If it feels right, we could choose this moment 🤍
+            <br> No drama, just real friendship.
+        </h1>
+
+        <div class="buttons-container">
+            <button class="btn btn-yes" id="yesBtn1">✅ YES</button>
+            <button class="btn btn-no" id="noBtn1">❌ NO</button>
+        </div>
+    </div>
+
+    <!-- Page 2 - First Step -->
+    <div class="page page2" id="page2">
+        <h1 class="typing-text">One step closer to make Avinash a great friend ❤️</h1>
+        <div class="hearts-container" id="hearts-container"></div>
+    </div>
+
+    <!-- Page 3 - Funny Warning -->
+    <div class="page page3" id="page3">
+        <h1>⚠️ Friendship Warning! ⚠️</h1>
+        <div class="message-box">
+            <p>"Dost apne risk pe banayein! 😅</p>
+            <p>Avinash ek achha insaan hai,</p>
+            <p>Lekin aage ki guarantee mera nahi hai!"</p>
+            <p>Kya aap phir bhi risk lena chahte hain? 🤔</p>
+        </div>
+        <div class="buttons-container">
+            <button class="btn btn-yes" id="yesBtn2">✅ Haan! Risk Le Leta Hu!</button>
+            <button class="btn btn-no" id="noBtn2">❌ Bhai Dar Gaya! 😰</button>
+        </div>
+    </div>
+
+    <!-- Page 4 - Funny GIF with Message -->
+    <div class="page page4" id="page4">
+        <div class="gif-container">
+            <img src="https://img.freepik.com/premium-vector/young-man-with-bubbles-speech-thinking_51635-7060.jpg?semt=ais_hybrid&w=740&q=80" alt="Funny GIF" class="funny-gif">
+        </div>
+        <h1 class="funny-message">Shiya! Dost mil jayega tujhe! 🎉</h1>
+        <div class="message-box">
+            <p>Moj-Moj honge! Kya tum nhi chahte ki itna achha insaan aapka dost bane?</p>
+            <p>Care karega, haan thoda nadan hai, lekin dil ka sachha hai! ❤️</p>
+            <p>Phir bhi sochna hai? 🤨</p>
+        </div>
+        <div class="buttons-container">
+            <button class="btn btn-yes" id="yesBtn3">✅ Bilkul! Dost Bana Lo! 🥰</button>
+            <button class="btn btn-no" id="noBtn3">❌ Abhi bhi soch raha hu... 🤔</button>
+        </div>
+    </div>
+
+    <!-- Page 5 - Final Certificate -->
+    <div class="page page5" id="page5">
+        <div class="certificate-container">
+            <div class="certificate">
+                <div class="certificate-header">
+                    <h2>🏆 OFFICIAL FRIENDSHIP CERTIFICATE 🏆</h2>
+                </div>
+                <div class="certificate-body">
+                    <div class="seal">✉️</div>
+                    <div class="award-to">This certifies that</div>
+                    <div class="recipient-name">SHIYA PATHANIA</div>
+                    <div class="award-text">
+                        has officially accepted <span class="highlight">AVINASH</span> as their permanent friend!
+                    </div>
+                    <div class="qualities">
+                        <p>✓ Lifetime Friendship Guaranteed</p>
+                        <p>✓ Unlimited Care & Support</p>
+                        <p>✓ 24/7 Funny Moments</p>
+                        <p>✓ Genuine Friendship Seal</p>
+                    </div>
+                    <div class="signature">
+                        <div class="sign-line"></div>
+                        <div class="sign-name">Avinash's Digital Signature</div>
+                    </div>
+                    <div class="date">Date: <span id="currentDate"></span></div>
+                </div>
+                <div class="certificate-footer">
+                    <p>Congratulations! You made an excellent choice! 🎊</p>
+                </div>
+            </div>
+        </div>
+        <div class="celebration-gif">
+            <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Celebration">
+        </div>
+        <div class="final-message">
+            <p>Thank you for choosing friendship! ❤️</p>
+            <p>Now let's create amazing memories together! 🥳</p>
+        </div>
+    </div>
+
+    <!-- No Button Click Popup -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup">
+            <div class="popup-header">
+                <span class="popup-close" id="popupClose">&times;</span>
+                <h2>Oye! Kya kar rahe ho? 😡</h2>
+            </div>
+            <div class="popup-body">
+                <div class="angry-gif">
+                    <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" alt="Angry GIF">
+                </div>
+                <p class="popup-message">Itna achha insaan hai, YES choose karo na!</p>
+                <p class="popup-message">NO pe kyu jana hai aapko? 😤</p>
+                <p class="popup-message">Maine toh kabhi socha bhi nahi tha aap itne stubborn honge! 😒</p>
+                <p class="popup-message">Chalo, ab ek baar phir soch lo... 🤗</p>
+            </div>
+            <div class="popup-footer">
+                <button class="btn btn-yes" id="popupYesBtn">Theek Hai, YES! 😊</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Music Toggle -->
+    <div class="music-toggle" id="musicToggle">
+        <i class="fas fa-music"></i>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-clear-sky-479.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
